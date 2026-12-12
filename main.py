@@ -15,3 +15,12 @@ def root():
 @app.get("/health")
 def health():
     return {"status": "ok, hello, hello, hi"}
+
+@app.get("/hahaha")
+def hahaha():
+    return {
+        "status": "ok",
+        "say": "hello",
+        "count": "hello",
+        "wow": "hi"
+    }
